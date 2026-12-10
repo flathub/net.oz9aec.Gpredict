@@ -1,0 +1,27 @@
+--- a/data/metainfo/dk.oz9aec.Gpredict.metainfo.xml
++++ b/data/metainfo/dk.oz9aec.Gpredict.metainfo.xml
+@@ -32,4 +32,24 @@
+   </screenshots>
+   <launchable type="desktop-id">gpredict.desktop</launchable>
+   <content_rating type="oars-1.1" />
++  <releases>
++    <release version="2.7.0" date="2026-11-01">
++      <url>https://github.com/csete/gpredict/releases#release-v2.7</url>
++    </release>
++    <release version="2.6.0" date="2026-08-16">
++      <url>https://github.com/csete/gpredict/releases#release-v2.6</url>
++    </release>
++    <release version="2.5.2" date="2026-07-20">
++      <url>https://github.com/csete/gpredict/releases#release-v2.5.2</url>
++    </release>
++    <release version="2.5.1" date="2026-03-22">
++      <url>https://github.com/csete/gpredict/releases#release-v2.5.1</url>
++    </release>
++    <release version="2.5" date="2026-03-22">
++      <url>https://github.com/csete/gpredict/releases#release-v2.5</url>
++    </release>
++    <release version="2.4" date="2025-11-27">
++      <url>https://github.com/csete/gpredict/releases#release-v2.4</url>
++    </release>
++  </releases>
+ </component>

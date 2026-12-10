@@ -6,6 +6,7 @@ command: gpredict
 copy-icon: true
 rename-icon: gpredict_icon_color
 rename-desktop-file: gpredict.desktop
+rename-appdata-file: dk.oz9aec.Gpredict.metainfo.xml
 finish-args:
   - --share=ipc
   - --socket=x11
@@ -48,7 +49,6 @@ modules:
 
   - name: gpredict
     post-install:
-      - install -Dm644 ${FLATPAK_ID}.metainfo.xml -t /app/share/metainfo/
       - install -Dm644 pixmaps/logos/gpredict_icon_color.svg -t /app/share/icons/hicolor/scalable/apps/
     sources:
       - type: archive
@@ -57,5 +57,5 @@ modules:
       - type: patch
         path: no-configure.patch
         use-git: true
-      - type: file
-        path: net.oz9aec.Gpredict.metainfo.xml
+      - type: patch
+        path: add-appstream-releases.patch
