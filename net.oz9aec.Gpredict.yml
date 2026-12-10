@@ -4,7 +4,7 @@ runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: gpredict
 copy-icon: true
-rename-icon: gpredict_icon_color
+rename-icon: gpredict
 rename-desktop-file: gpredict.desktop
 rename-appdata-file: dk.oz9aec.Gpredict.metainfo.xml
 finish-args:
@@ -48,8 +48,6 @@ modules:
           url-template: https://github.com/Hamlib/Hamlib/releases/download/$version/hamlib-$version.tar.gz
 
   - name: gpredict
-    post-install:
-      - install -Dm644 pixmaps/logos/gpredict_icon_color.svg -t /app/share/icons/hicolor/scalable/apps/
     sources:
       - type: archive
         url: https://github.com/csete/gpredict/releases/download/v2.7/gpredict-2.7.tar.bz2
